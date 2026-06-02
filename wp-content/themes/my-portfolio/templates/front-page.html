@@ -1,81 +1,65 @@
-<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:columns {"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"blockGap":{"top":"0","left":"0"}}}} -->
+<div class="wp-block-columns" style="margin-top:0;margin-bottom:0"><!-- wp:column {"width":"25%","style":{"spacing":{"padding":{"right":"0","left":"3rem"}},"color":{"background":"#ffffff1a"}}} -->
+<div class="wp-block-column has-background" style="background-color:#ffffff1a;padding-right:0;padding-left:3rem;flex-basis:25%"><!-- wp:template-part {"slug":"sidebar","area":"uncategorized"} /--></div>
+<!-- /wp:column -->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
-
-	<!-- Hero -->
-	<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"4rem","bottom":"4rem"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group alignfull">
-		<!-- wp:site-title {"level":1} /-->
-		<!-- wp:site-tagline /-->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- キャラクター -->
-	<!-- wp:group {"style":{"spacing":{"padding":{"top":"3rem","bottom":"3rem"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group">
-		<!-- wp:heading {"level":2} -->
-		<h2>キャラクター</h2>
-		<!-- /wp:heading -->
-
-		<!-- wp:query {"query":{"perPage":6,"postType":"post","taxQuery":{"category":[4]}}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1"} /-->
-				<!-- wp:post-title {"isLink":true,"level":3} /-->
-			<!-- /wp:post-template -->
-
-			<!-- wp:query-no-results -->
-			<!-- wp:paragraph -->
-			<p>まだ投稿がありません。</p>
-			<!-- /wp:paragraph -->
-			<!-- /wp:query-no-results -->
-		</div>
-		<!-- /wp:query -->
-
-		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"right"}} -->
-		<div class="wp-block-buttons">
-			<!-- wp:button {"className":"is-style-outline"} -->
-			<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/category/character">すべて見る</a></div>
-			<!-- /wp:button -->
-		</div>
-		<!-- /wp:buttons -->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- 似顔絵 -->
-	<!-- wp:group {"style":{"spacing":{"padding":{"top":"3rem","bottom":"3rem"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group">
-		<!-- wp:heading {"level":2} -->
-		<h2>似顔絵</h2>
-		<!-- /wp:heading -->
-
-		<!-- wp:query {"query":{"perPage":6,"postType":"post","taxQuery":{"category":[5]}}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1"} /-->
-				<!-- wp:post-title {"isLink":true,"level":3} /-->
-			<!-- /wp:post-template -->
-
-			<!-- wp:query-no-results -->
-			<!-- wp:paragraph -->
-			<p>まだ投稿がありません。</p>
-			<!-- /wp:paragraph -->
-			<!-- /wp:query-no-results -->
-		</div>
-		<!-- /wp:query -->
-
-		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"right"}} -->
-		<div class="wp-block-buttons">
-			<!-- wp:button {"className":"is-style-outline"} -->
-			<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/category/portrait">すべて見る</a></div>
-			<!-- /wp:button -->
-		</div>
-		<!-- /wp:buttons -->
-	</div>
-	<!-- /wp:group -->
-
-</main>
+<!-- wp:column {"width":"66.66%"} -->
+<div class="wp-block-column" style="flex-basis:66.66%"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}}} -->
+<section class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group" style="border-top-color:var(--wp--preset--color--white);border-top-width:2px;border-right-style:none;border-right-width:0px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:group {"className":"section-header"} -->
+<div class="wp-block-group section-header"><!-- wp:heading {"className":"section-title","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"xxl"} -->
+<h2 class="wp-block-heading section-title has-white-color has-text-color has-link-color has-xxl-font-size">ABOUT ME</h2>
+<!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white"} -->
+<p class="has-white-color has-text-color has-link-color">私について</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"section-body","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"2rem","right":"2rem"},"margin":{"top":"2rem"}}}} -->
+<div class="wp-block-group section-body" style="margin-top:2rem;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:columns {"align":"none","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"backgroundColor":"white"} -->
+<div class="wp-block-columns has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:column {"width":"40%"} -->
+<div class="wp-block-column" style="flex-basis:40%"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"width":"276px","height":"auto","sizeSlug":"thumbnail","linkDestination":"none"} -->
+<figure class="wp-block-image size-thumbnail is-resized"><img src="https://cuddly-space-disco-p7r74jwp6g6xc4xr-8080.app.github.dev/wp-content/uploads/2026/06/girl_15-150x150.png" alt="" class="" style="width:276px;height:auto"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"60%","style":{"spacing":{"blockGap":"3rem","padding":{"top":"2rem","bottom":"2rem"}}}} -->
+<div class="wp-block-column" style="padding-top:2rem;padding-bottom:2rem;flex-basis:60%"><!-- wp:paragraph {"placeholder":"コンテンツ…","fontSize":"xxl"} -->
+<p class="has-xxl-font-size">岩坪　友佳</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"md"} -->
+<p class="has-md-font-size">フロントエンドエンジニア／２級ウェブデザイン技能士／子ども二人／特技はキャラクターイラストを描くこと</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}}} -->
+<section class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group" style="border-top-color:var(--wp--preset--color--white);border-top-width:2px;border-right-style:none;border-right-width:0px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:group {"className":"section-header"} -->
+<div class="wp-block-group section-header"><!-- wp:heading {"className":"section-title","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"xxl"} -->
+<h2 class="wp-block-heading section-title has-white-color has-text-color has-link-color has-xxl-font-size">WORKS</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white"} -->
+<p class="has-white-color has-text-color has-link-color">イラスト</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"section-body","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"2rem","right":"2rem"},"margin":{"top":"2rem"}}}} -->
+<div class="wp-block-group section-body" style="margin-top:2rem;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->

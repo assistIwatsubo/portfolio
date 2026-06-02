@@ -1,1 +1,5 @@
 .env
+wp-config.php
+
+# WordPress official default themes
+wp-content/themes/twenty*/

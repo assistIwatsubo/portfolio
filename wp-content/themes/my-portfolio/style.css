@@ -13,3 +13,39 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: my-portfolio
 Tags: full-site-editing, block-patterns, style-variations
 */
+
+/* サイドバーを上部にスティッキー固定するカラムレイアウト */
+.has-sticky-sidebar {
+	align-items: flex-start !important;
+}
+.has-sticky-sidebar > .wp-block-column:first-child {
+	position: sticky;
+	top: 0;
+	max-height: 100vh;
+	overflow-y: auto;
+}
+
+/* wp-block-list のデフォルト padding-inline-start をリセット
+   （FSE からの padding 設定を有効にするため） */
+ul.wp-block-list {
+	padding-inline-start: 0;
+}
+
+/* List: 記号なし */
+ul.wp-block-list.is-style-no-bullets {
+	list-style: none !important;
+	padding-left: 0 !important;
+}
+ul.wp-block-list.is-style-no-bullets ul {
+	list-style: none !important;
+	padding-left: 1rem !important;
+}
+
+/* List: ダッシュ */
+ul.wp-block-list.is-style-dash {
+	list-style: none !important;
+	padding-left: 0 !important;
+}
+ul.wp-block-list.is-style-dash > li::before {
+	content: '-';
+}
