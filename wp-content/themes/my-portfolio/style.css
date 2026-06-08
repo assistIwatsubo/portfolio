@@ -19,8 +19,16 @@ html {
 	scroll-behavior: smooth;
 }
 
-/* ヘッダーリンク */
+/* ヘッダー */
+header.is-position-fixed {
+	z-index: 10;
+}
 header .wp-block-heading a {
+	text-decoration: none;
+}
+
+/* 前後ナビゲーション */
+.wp-block-post-navigation-link a {
 	text-decoration: none;
 }
 
@@ -49,6 +57,12 @@ ul.wp-block-list.is-style-no-bullets {
 ul.wp-block-list.is-style-no-bullets ul {
 	list-style: none !important;
 	padding-left: 1rem !important;
+}
+
+/* サイドバー内余白リセット */
+.has-sticky-sidebar .wp-block-list {
+	margin-block-start: 0;
+	margin-block-end: 0;
 }
 
 /* サイドバーリンク */
