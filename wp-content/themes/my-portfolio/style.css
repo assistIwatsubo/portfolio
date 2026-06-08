@@ -14,6 +14,16 @@ Text Domain: my-portfolio
 Tags: full-site-editing, block-patterns, style-variations
 */
 
+/* スムーススクロール */
+html {
+	scroll-behavior: smooth;
+}
+
+/* ヘッダーリンク */
+header .wp-block-heading a {
+	text-decoration: none;
+}
+
 /* サイドバーを上部にスティッキー固定するカラムレイアウト */
 .has-sticky-sidebar {
 	align-items: flex-start !important;
@@ -39,6 +49,116 @@ ul.wp-block-list.is-style-no-bullets {
 ul.wp-block-list.is-style-no-bullets ul {
 	list-style: none !important;
 	padding-left: 1rem !important;
+}
+
+/* サイドバーリンク */
+.has-sticky-sidebar a {
+	color: inherit;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+.has-sticky-sidebar a:hover {
+	color: #ffffff !important;
+	text-decoration: none;
+}
+
+/* Works セクション：カテゴリ動的出力 */
+.works-category-section {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	padding: 3rem 2rem;
+}
+.works-category-name {
+	color: #fff ;
+	font-size: 2.625rem;
+	font-weight: 900;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: 1.5rem;
+}
+.works-category-name::before {
+	content: "-";
+	width: 1rem;
+	display: block;
+}
+.works-category-description {
+	color: #fff;
+	font-size: 1.5rem;
+	font-weight: bold;
+	flex: 1;
+	margin: 0;
+	padding-top: 0.5rem;
+}
+.works-category-empty {
+	color: #fff;
+	text-align: center;
+	font-weight: bold;
+	margin: 0;
+}
+.works-grid-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+}
+.works-grid-list li {
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.works-grid-list li:hover {
+	transform: translate(-4px, -4px);
+	box-shadow: 4px 4px 16px rgba(0, 0, 0, 0.35);
+}
+.post-thumb-link {
+	display: block;
+	border: 8px solid #fff;
+}
+.post-thumb-link img,
+.post-thumb-placeholder {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+	display: block;
+}
+.post-thumb-placeholder {
+	background-color: #ccc;
+}
+
+/* common-button：左から白背景スライドインアニメーション */
+.wp-block-button.is-style-outline .wp-block-button__link {
+	position: relative;
+	overflow: hidden;
+	z-index: 0;
+	transition: color 0.3s ease;
+}
+.wp-block-button.is-style-outline .wp-block-button__link::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: #fff;
+	transform: translateX(-100%);
+	transition: transform 0.3s ease;
+	z-index: -1;
+}
+.wp-block-button.is-style-outline .wp-block-button__link:hover::before {
+	transform: translateX(0);
+}
+.wp-block-button.is-style-outline .wp-block-button__link:hover {
+	color: #2F2F48 !important;
+}
+
+/* Works グリッド：hover で左上に浮き上がるアニメーション */
+.works-grid .wp-block-post-template > li {
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.works-grid .wp-block-post-template > li:hover {
+	transform: translate(-4px, -4px);
+	box-shadow: 4px 4px 16px rgba(0, 0, 0, 0.35);
 }
 
 /* List: ダッシュ */

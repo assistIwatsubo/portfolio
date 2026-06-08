@@ -1,13 +1,15 @@
-<!-- wp:columns {"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"blockGap":{"top":"0","left":"0"}}}} -->
-<div class="wp-block-columns" style="margin-top:0;margin-bottom:0"><!-- wp:column {"width":"25%","style":{"spacing":{"padding":{"right":"0","left":"3rem"}},"color":{"background":"#ffffff1a"}}} -->
-<div class="wp-block-column has-background" style="background-color:#ffffff1a;padding-right:0;padding-left:3rem;flex-basis:25%"><!-- wp:template-part {"slug":"sidebar","area":"uncategorized"} /--></div>
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header","className":"is-position-fixed","style":{"css":"position:fixed; top:0; right:0;\n"}} /-->
+
+<!-- wp:columns {"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"blockGap":{"top":"0","left":"0"},"padding":{"right":"0","left":"0"}},"css":"justify-content: center;"}} -->
+<div class="wp-block-columns has-custom-css" style="margin-top:0;margin-bottom:0;padding-right:0;padding-left:0"><!-- wp:column {"verticalAlignment":"stretch","width":"25%","className":"has-sticky-sidebar","style":{"spacing":{"padding":{"right":"0","left":"3rem","top":"0"},"blockGap":"0"},"color":{"background":"#ffffff1a"},"css":"position:relative;"},"layout":{"type":"default"}} -->
+<div class="wp-block-column is-vertically-aligned-stretch has-sticky-sidebar has-custom-css has-background" style="background-color:#ffffff1a;padding-top:0;padding-right:0;padding-left:3rem;flex-basis:25%"><!-- wp:template-part {"slug":"sidebar","area":"uncategorized","className":"is-sticky","style":{"css":"position: sticky;\ntop: 0;\nmax-height: 100vh;"}} /--></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"66.66%"} -->
 <div class="wp-block-column" style="flex-basis:66.66%"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}}} -->
-<section class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-column"><!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}},"anchor":"about-me"} -->
+<section id="about-me" class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group" style="border-top-color:var(--wp--preset--color--white);border-top-width:2px;border-right-style:none;border-right-width:0px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:group {"className":"section-header"} -->
 <div class="wp-block-group section-header"><!-- wp:heading {"className":"section-title","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"xxl"} -->
 <h2 class="wp-block-heading section-title has-white-color has-text-color has-link-color has-xxl-font-size">ABOUT ME</h2>
@@ -20,17 +22,17 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"section-body","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"2rem","right":"2rem"},"margin":{"top":"2rem"}}}} -->
-<div class="wp-block-group section-body" style="margin-top:2rem;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:columns {"align":"none","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"backgroundColor":"white"} -->
-<div class="wp-block-columns has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:column {"width":"40%"} -->
-<div class="wp-block-column" style="flex-basis:40%"><!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:image {"width":"276px","height":"auto","sizeSlug":"thumbnail","linkDestination":"none"} -->
-<figure class="wp-block-image size-thumbnail is-resized"><img src="https://cuddly-space-disco-p7r74jwp6g6xc4xr-8080.app.github.dev/wp-content/uploads/2026/06/girl_15-150x150.png" alt="" class="" style="width:276px;height:auto"/></figure>
+<div class="wp-block-group section-body" style="margin-top:2rem;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":{"left":"var:preset|spacing|40"}}},"backgroundColor":"white"} -->
+<div class="wp-block-columns are-vertically-aligned-center is-not-stacked-on-mobile has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"width":"289px","height":"auto","aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"is-style-default","style":{"border":{"radius":{"topLeft":"8px","topRight":"8px","bottomLeft":"8px","bottomRight":"8px"}}}} -->
+<figure class="wp-block-image size-large is-resized has-custom-border is-style-default"><img src="https://cuddly-space-disco-p7r74jwp6g6xc4xr-8080.app.github.dev/wp-content/uploads/2026/06/image2-1024x1024.png" alt="Xのアイコン用に書き下ろした自画像です。マンガ調に描きました。" style="border-top-left-radius:8px;border-top-right-radius:8px;border-bottom-left-radius:8px;border-bottom-right-radius:8px;aspect-ratio:1;object-fit:cover;width:289px;height:auto"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
 
-<!-- wp:column {"width":"60%","style":{"spacing":{"blockGap":"3rem","padding":{"top":"2rem","bottom":"2rem"}}}} -->
-<div class="wp-block-column" style="padding-top:2rem;padding-bottom:2rem;flex-basis:60%"><!-- wp:paragraph {"placeholder":"コンテンツ…","fontSize":"xxl"} -->
+<!-- wp:column {"verticalAlignment":"center","width":"60%","style":{"spacing":{"blockGap":"3rem","padding":{"top":"2rem","bottom":"2rem"}}}} -->
+<div class="wp-block-column is-vertically-aligned-center" style="padding-top:2rem;padding-bottom:2rem;flex-basis:60%"><!-- wp:paragraph {"placeholder":"コンテンツ…","fontSize":"xxl"} -->
 <p class="has-xxl-font-size">岩坪　友佳</p>
 <!-- /wp:paragraph -->
 
@@ -42,8 +44,8 @@
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}}} -->
-<section class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<!-- wp:group {"tagName":"section","metadata":{"categories":["featured"],"patternName":"my-portfolio/section","name":"Section"},"className":"section","style":{"spacing":{"padding":{"top":"5rem","bottom":"0rem"}}},"anchor":"works"} -->
+<section id="works" class="wp-block-group section" style="padding-top:5rem;padding-bottom:0rem"><!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|white","width":"2px"},"right":{"width":"0px","style":"none"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}},"spacing":{"padding":{"right":"2rem","left":"2rem","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group" style="border-top-color:var(--wp--preset--color--white);border-top-width:2px;border-right-style:none;border-right-width:0px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"><!-- wp:group {"className":"section-header"} -->
 <div class="wp-block-group section-header"><!-- wp:heading {"className":"section-title","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"xxl"} -->
 <h2 class="wp-block-heading section-title has-white-color has-text-color has-link-color has-xxl-font-size">WORKS</h2>
@@ -55,9 +57,9 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"section-body","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"2rem","right":"2rem"},"margin":{"top":"2rem"}}}} -->
-<div class="wp-block-group section-body" style="margin-top:2rem;padding-top:var(--wp--preset--spacing--40);padding-right:2rem;padding-bottom:var(--wp--preset--spacing--40);padding-left:2rem"></div>
-<!-- /wp:group --></section>
+<!-- wp:shortcode -->
+[works_sections]
+<!-- /wp:shortcode --></section>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
